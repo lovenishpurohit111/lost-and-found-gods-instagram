@@ -277,5 +277,16 @@
     "reflection": "The closing verse joins wisdom with courageous action.",
     "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=18&field_nsutra_value=78&language=dv",
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita"
+  },
+  {
+    "ref": "1.1",
+    "verse": "धृतराष्ट्र उवाच धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय",
+    "iast": "dhṛitarāśhtra uvācha dharma-kṣhetre kuru-kṣhetre samavetā yuyutsavaḥ māmakāḥ pāṇḍavāśhchaiva kimakurvata sañjaya",
+    "meaning": "King Dhritarashtra asks Sanjaya what his sons and the sons of Pandu did when they gathered together on the holy field of Kurukshetra, eager for battle.",
+    "reflection": "When we find ourselves at the threshold of difficult conflicts, it is natural to ask for a truthful account of what is unfolding.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=1&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
