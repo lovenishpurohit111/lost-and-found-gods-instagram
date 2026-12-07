@@ -299,5 +299,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.3",
+    "verse": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम्। व्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता",
+    "iast": "paśhyaitāṁ pāṇḍu-putrāṇām āchārya mahatīṁ chamūm vyūḍhāṁ drupada-putreṇa tava śhiṣhyeṇa dhīmatā",
+    "meaning": "Duryodhana points out to his teacher Drona the vast military formation of the Pandavas, arranged by Drupada's clever son.",
+    "reflection": "Noticing the challenges and obstacles ahead with a calm and observant mind is often the first step in understanding a difficult situation.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=3&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
