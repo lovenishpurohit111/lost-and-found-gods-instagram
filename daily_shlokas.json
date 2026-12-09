@@ -332,5 +332,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.6",
+    "verse": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान्। सौभद्रो द्रौपदेयाश्च सर्व एव महारथाः",
+    "iast": "saubhadro draupadeyāśhcha sarva eva mahā-rathāḥ",
+    "meaning": "The verse lists powerful warriors on the Pandava side, including Yuddhamanyu, Vikrant Uttamaujas, Abhimanyu the son of Subhadra, and the sons of Draupadi, all described as great chariot-warriors.",
+    "reflection": "Recognizing the individual strengths of those around us helps us appreciate the shared efforts in any collective endeavor.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=6&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
