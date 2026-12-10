@@ -343,5 +343,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.7",
+    "verse": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम। नायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते",
+    "iast": "asmākaṁ tu viśhiṣhṭā ye tānnibodha dwijottama nāyakā mama sainyasya sanjñārthaṁ tānbravīmi te",
+    "meaning": "Duryodhana speaks to Drona, asking him to take note of the most distinguished commanders who lead his own army.",
+    "reflection": "Acknowledging the key people around us in moments of preparation helps bring clarity and focus to the tasks we face.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=7&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
