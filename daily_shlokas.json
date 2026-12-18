@@ -409,5 +409,27 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.13",
+    "verse": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः। सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत्",
+    "iast": "tataḥ śhaṅkhāśhcha bheryaśhcha paṇavānaka-gomukhāḥ sahasaivābhyahanyanta sa śhabdastumulo ’bhavat",
+    "meaning": "Suddenly, conchs, kettledrums, tabors, drums, and horns were all sounded together, creating a tumultuous noise.",
+    "reflection": "Sudden bursts of noise and activity can often jolt us into paying attention to the heavy moments we are about to face.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=13&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.14",
+    "verse": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ। माधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः",
+    "iast": "tataḥ śhvetairhayairyukte mahati syandane sthitau mādhavaḥ pāṇḍavaśhchaiva divyau śhaṅkhau pradadhmatuḥ",
+    "meaning": "Seated in a grand chariot yoked with white horses, Krishna and Arjuna then blew their divine conch shells.",
+    "reflection": "When facing moments of great transition or uncertainty, taking a deliberate pause to center ourselves can help us meet the challenge with steadiness.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=14&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
