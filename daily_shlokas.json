@@ -464,5 +464,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.18",
+    "verse": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते। सौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक्",
+    "iast": "drupado draupadeyāśhcha sarvaśhaḥ pṛithivī-pate saubhadraśhcha mahā-bāhuḥ śhaṅkhāndadhmuḥ pṛithak pṛithak",
+    "meaning": "King Drupada, all the sons of Draupadi, and the mighty-armed son of Subhadra each blew their respective conch shells.",
+    "reflection": "When many voices join together in a shared moment, each individual contribution still retains its own distinct presence.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=18&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
