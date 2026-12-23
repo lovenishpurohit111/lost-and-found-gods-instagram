@@ -475,5 +475,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.19",
+    "verse": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्। नभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्",
+    "iast": "sa ghoṣho dhārtarāṣhṭrāṇāṁ hṛidayāni vyadārayat nabhaśhcha pṛithivīṁ chaiva tumulo nunādayan",
+    "meaning": "The immense, tumultuous sound of the conch shells resonated through the sky and earth, shattering the hearts of Dhritarashtra's sons.",
+    "reflection": "Sudden moments of high tension and loud pressure can test our inner resolve before any actual conflict even begins.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=19&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
