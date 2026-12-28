@@ -530,5 +530,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.24",
+    "verse": "संजय उवाच एवमुक्तो हृषीकेशो गुडाकेशेन भारत। सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम्",
+    "iast": "sañjaya uvācha evam ukto hṛiṣhīkeśho guḍākeśhena bhārata senayor ubhayor madhye sthāpayitvā rathottamam",
+    "meaning": "Sanjaya told Dhritarashtra that, when requested by Arjuna, Krishna placed their magnificent chariot between the two opposing armies.",
+    "reflection": "When faced with difficult decisions, pausing to step back and clearly observe the situation can help bring much-needed clarity.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=24&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
