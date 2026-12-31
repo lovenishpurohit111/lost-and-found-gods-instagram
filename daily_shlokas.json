@@ -563,5 +563,16 @@
     "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
     "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
     "interpretation_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "ref": "1.27",
+    "verse": "श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि। तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान्",
+    "iast": "tān samīkṣhya sa kaunteyaḥ sarvān bandhūn avasthitān kṛipayā parayāviṣhṭo viṣhīdann idam abravīt",
+    "meaning": "Seeing all his relatives, friends, and elders gathered in both armies, Arjuna was overcome with deep compassion and despair, and spoke these words.",
+    "reflection": "Witnessing the pain of those we care about can sometimes make it difficult to know the right path forward.",
+    "source_url": "https://www.gitasupersite.iitk.ac.in/srimad?field_chapter_value=1&field_nsutra_value=27&language=dv",
+    "book": "Mahabharata · Bhishma Parva · Bhagavad Gita",
+    "text_source": "Sanskrit and IAST: gita/gita open corpus (Unlicense), pinned source revision c6fce39595445768876ddbb8d1268a9c935e1d2b.",
+    "interpretation_model": "gemini-3.5-flash-lite"
   }
 ]
